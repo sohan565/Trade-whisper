@@ -1,0 +1,7 @@
+faster-whisper
+numpy
+yt-dlp
+fastapi
+uvicorn
+google-genai
+jinja2
